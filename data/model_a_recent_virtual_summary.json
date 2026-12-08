@@ -1,7 +1,7 @@
 {
   "strategyId": "model-a-retro-flex-v2",
-  "throughDate": "2026-12-06",
-  "windowStart": "2026-11-07",
+  "throughDate": "2026-12-07",
+  "windowStart": "2026-11-08",
   "records": 0,
   "hits": 0,
   "stake": 0,
@@ -69,21 +69,22 @@
       "averageWinningPayout": 0.0
     }
   },
-  "historyLastDay": 739956,
-  "historyUpdateRaces": 151649,
-  "historyStateBytes": 4371188,
-  "historyStateSha256": "d7bcce7d0e381300b71a9e97f3b0373b4c0397c2b60dd56c4a69bd1ebae22353",
+  "historyLastDay": 739957,
+  "historyUpdateRaces": 151769,
+  "historyStateBytes": 4372929,
+  "historyStateSha256": "29fb52973ddaa13a7bae64d9ce50a05b53499277c9ad0a0eebe584066c5fef45",
   "populationThisRun": {
-    "sourceRaces": 156,
-    "eligibleSettled": 144,
-    "skippedUnsettledOrNonUnique": 12,
+    "sourceRaces": 132,
+    "eligibleSettled": 122,
+    "skippedUnsettledOrNonUnique": 10,
+    "missingRequiredInput": 2,
     "oddsDayFetchFailure": 1,
-    "skippedMissingAll120Odds": 144
+    "skippedMissingAll120Odds": 120
   },
   "forecastMarketInputs": false,
   "postRaceOddsAllocation": true,
   "preCloseOddsClaim": false,
   "automaticBuy": false,
   "resultUsedForSelection": false,
-  "oddsArchiveCommit": "324db184595cc738334ebac247f3f4fe21441df0"
+  "oddsArchiveCommit": "403c494d5460b62ae19b01a1cc2d1eedc32cc7c6"
 }
