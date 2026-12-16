@@ -73,13 +73,7 @@
   "historyUpdateRaces": 152921,
   "historyStateBytes": 4389480,
   "historyStateSha256": "4ea0fbf15c42ab7f0d4ae5f9fc176c2e68287cc135e5749a046ad00f945e4ea0",
-  "populationThisRun": {
-    "sourceRaces": 324,
-    "skippedUnsettledOrNonUnique": 24,
-    "eligibleSettled": 300,
-    "oddsDayFetchFailure": 2,
-    "skippedMissingAll120Odds": 300
-  },
+  "populationThisRun": {},
   "forecastMarketInputs": false,
   "postRaceOddsAllocation": true,
   "preCloseOddsClaim": false,
