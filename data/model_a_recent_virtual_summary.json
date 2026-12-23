@@ -1,7 +1,7 @@
 {
   "strategyId": "model-a-retro-flex-v2",
-  "throughDate": "2026-12-21",
-  "windowStart": "2026-11-22",
+  "throughDate": "2026-12-22",
+  "windowStart": "2026-11-23",
   "records": 0,
   "hits": 0,
   "stake": 0,
@@ -69,16 +69,16 @@
       "averageWinningPayout": 0.0
     }
   },
-  "historyLastDay": 739971,
-  "historyUpdateRaces": 153779,
-  "historyStateBytes": 4400605,
-  "historyStateSha256": "94c89acd0d1f0dc152690d62c8143f6fdf21e5bd637e09d5bdde4f05c3e67e48",
+  "historyLastDay": 739972,
+  "historyUpdateRaces": 153913,
+  "historyStateBytes": 4402439,
+  "historyStateSha256": "319d4f5807f5f7840d8126c6a74bfe3abbbc37e41802bf527dc3ac09ed16d629",
   "populationThisRun": {
     "sourceRaces": 144,
-    "eligibleSettled": 127,
-    "skippedUnsettledOrNonUnique": 17,
+    "eligibleSettled": 134,
+    "skippedUnsettledOrNonUnique": 10,
     "oddsDayFetchFailure": 1,
-    "skippedMissingAll120Odds": 127
+    "skippedMissingAll120Odds": 134
   },
   "forecastMarketInputs": false,
   "postRaceOddsAllocation": true,
